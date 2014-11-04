@@ -12,7 +12,6 @@ We welcome all contributions! We just ask that you follow some simple guidelines
 
 **Coverage as of Nov. 4th, 2014**
 ```
-=============================== Coverage summary ===============================
 Statements   : 89.09% ( 49/55 )
 Branches     : 88.89% ( 40/45 )
 Functions    : 100% ( 5/5 )
