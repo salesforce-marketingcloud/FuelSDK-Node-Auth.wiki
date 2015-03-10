@@ -1,5 +1,3 @@
-Welcome to the Fuel-Node-Auth wiki!
-
 - Docs
     - [Initialization][3]
     - API Docs
