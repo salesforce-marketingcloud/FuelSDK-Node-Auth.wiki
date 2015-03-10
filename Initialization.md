@@ -1,5 +1,3 @@
-## Initialization
-
 **new FuelAuth( options )**
 * *options*
 	* required: yes
