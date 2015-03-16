@@ -12,10 +12,12 @@ We welcome all contributions! We just ask that you follow some simple guidelines
 
 **Coverage as of Nov. 4th, 2014**
 ```
-Statements   : 89.09% ( 49/55 )
-Branches     : 88.89% ( 40/45 )
-Functions    : 100% ( 5/5 )
-Lines        : 89.09% ( 49/55 )
+=============================== Coverage summary ===============================
+Statements   : 93.15% ( 68/73 )
+Branches     : 91.07% ( 51/56 )
+Functions    : 100% ( 11/11 )
+Lines        : 93.15% ( 68/73 )
+================================================================================
 ```
 
 [1]: https://github.com/ExactTarget/Fuel-Node-Auth/blob/master/.jshintrc
