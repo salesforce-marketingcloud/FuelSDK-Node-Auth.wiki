@@ -1,8 +1,7 @@
 - Docs
-    - [Initialization][3]
-    - API Docs
-        - [isExpired][5]
-        - [getAccessToken][4]
+  - [Initialization][3]
+  - [fn - isExpired][5]
+  - [fn - getAccessToken][4]
 - [Contributing to Fuel-Node-Auth][1]
 - [Releases][2] (collaborators only)
 
