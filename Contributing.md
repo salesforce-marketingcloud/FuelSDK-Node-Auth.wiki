@@ -7,7 +7,7 @@ We welcome all contributions! We just ask that you follow some simple guidelines
     2. Rebase commits into manageable chunks relevant to contributed functionality
         * Please use **descriptive** commit messages. Take a look at the projects past commit messages to get a feel
     3. **Write tests**, if you've added functionality that the current tests don't cover
-        * Tests are written in mocha. To generate coverage --> `istanbul cover _mocha test/specs`
+        * Tests are written in mocha. To generate coverage --> `istanbul cover _mocha test/`
         * I've include the test coverage below. It should stay the same, or go up (never down)
 
 **Coverage as of June 27th, 2015**
